@@ -1,0 +1,11 @@
+@page
+@model WebApplication1.Pages.AddModel
+
+<h2>Новая мысль</h2>
+
+<form method="post">
+    <textarea asp-for="Content" rows="4" class="form-control"></textarea>
+    <input asp-for="Author" />
+    
+    <button type="submit" class="btn btn-dark mt-3">Сохранить</button>
+</form>

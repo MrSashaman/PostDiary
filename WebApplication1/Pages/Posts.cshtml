@@ -1,0 +1,15 @@
+@page
+@model PostsModel
+
+<h2>Все мысли</h2>
+
+@foreach (var post in Model.Posts)
+{
+    <div class="card mt-3 p-3">
+        <p>@post.Content</p>
+        
+        <p>Автор: @(post.Author ?? "NULL")</p>
+        
+        <small>@post.CreatedAt</small>
+    </div>
+}
